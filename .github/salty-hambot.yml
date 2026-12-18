@@ -1,0 +1,18 @@
+approval:
+  human_required:
+    # REST headers, credential validation and WebSocket authentication.
+    - "src/**/connection.ts"
+    # toWsUrl selects the destination for authenticated sockets.
+    - "src/api-utils.ts"
+    - "src/**/schemas.ts"
+    - "src/platform/node.ts"
+    - "src/platform/browser.ts"
+    - "src/platform/env.ts"
+    - "src/platform/types.ts"
+    - "src/**/auth*/**"
+    - "src/**/*auth*.ts"
+    - "src/**/*apiKey*.ts"
+    - "src/**/*token*.ts"
+    # Published bundles and version metadata. Manifests are covered centrally.
+    - "tsup.config.*"
+    - "src/version.ts"
